@@ -26,4 +26,8 @@ A weather resistant matchbox with a striker slot, keeps matches protected agains
 
 ## Links & Media
 - **Demo** [Link to Onshape Document](https://cad.onshape.com/documents/21752589f3f32c8e6604202a/w/2825b9f9c50fcbb7a8fa4aed/e/fdc83d0ec498b547f2d3c3cb?renderMode=0&uiState=6b2cba395e5069308beac212)
-- **Images:** [Link or relative path to photos/renders in the repo]
+- **Images:** 
+
+![img](./Images/img1.png)
+![img](./Images/img2.png)
+![img](./Images/img3.png)

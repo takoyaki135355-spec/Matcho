@@ -21,7 +21,7 @@ A weather resistant matchbox with a striker slot, keeps matches protected agains
 3. Put in your matches (tips away from the striker) and have fun
 
 ## Prior Work & AI Disclosure
-- **Prior work:** Brand project.
+- **Prior work:** Brand new project.
 - **AI usage:** AI was used to give me a template for this README. All other work is authentic.
 
 ## Links & Media

@@ -13,10 +13,10 @@ A weather resistant matchbox with a striker slot, keeps matches protected agains
 ## Design & CAD / Hardware Details
 - **Modeling / CAD tool:** Onshape
 - **Dimensions:** 34.5 x 27.5 x 61mm
-- **Recommended materials:** ASA, Low UV breakdown high impact strength
+- **Recommended materials:** ASA, Low UV breakdown, high impact strength
 
 ## Assembly & Usage
-1. Print/fabricate the body and 
+1. Print/fabricate the body
 2. Optionally install striker and attach to your bag
 3. Put in your matches (tips away from the striker) and have fun
 
